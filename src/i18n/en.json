@@ -1,0 +1,250 @@
+{
+  "common": {
+    "appName": "NeuroReset",
+    "tagline": "Performance. Clarity. Control.",
+    "languageSelection": "Select your language",
+    "language": "Language",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "cancel": "Cancel",
+    "viewProtocol": "View My Protocol",
+    "activateProtocol": "Activate Protocol",
+    "limitedAccess": "Continue with limited access",
+    "enShort": "EN",
+    "deShort": "DE",
+    "scienceInformed": "Science-informed",
+    "notMedicalAdviceShort": "Not medical advice",
+    "soon": "More goals coming soon",
+    "day": "Day",
+    "score": "Score",
+    "none": "None",
+    "mild": "Mild",
+    "moderate": "Moderate",
+    "severe": "Severe"
+  },
+  "onboarding": {
+    "notice": "Notice",
+    "disclaimerTitle": "Before You Begin",
+    "disclaimerBody": "NeuroReset is an educational habit-tracking tool. It does not diagnose, treat, or cure any medical condition. Content is for informational purposes only. If you are experiencing a medical emergency or mental health crisis, contact a healthcare professional or emergency services immediately.",
+    "agree": "I Understand — Continue",
+    "goalTitle": "What's your goal?",
+    "goalSubtitle": "Your reset protocol is built around this.",
+    "goals": {
+      "quit_cannabis": "Quit cannabis completely",
+      "reduce_cannabis": "Reduce cannabis use",
+      "dopamine_reset": "Dopamine reset / rebuild focus",
+      "quit_nicotine": "Quit nicotine",
+      "reduce_alcohol": "Reduce alcohol"
+    },
+    "frequencyTitle": "How often do you use?",
+    "frequencies": {
+      "multiple_daily": "Multiple times per day",
+      "once_daily": "Once daily",
+      "most_days": "Most days",
+      "few_weekly": "A few times per week",
+      "already_stopped": "I've already stopped"
+    },
+    "historyTitle": "Your usage history",
+    "durationLabel": "Duration of use",
+    "durations": {
+      "under_1yr": "Under 1 year",
+      "1_3yr": "1–3 years",
+      "3_5yr": "3–5 years",
+      "5plus_yr": "5+ years"
+    },
+    "methodLabel": "Primary method",
+    "methods": {
+      "flower": "Flower",
+      "vape": "Vape",
+      "concentrate": "Concentrate",
+      "edibles": "Edibles"
+    },
+    "timingTitle": "When do you typically use?",
+    "timingSubtitle": "Select all that apply",
+    "timings": {
+      "morning": "Morning",
+      "afternoon_evening": "Afternoon / Evening",
+      "night": "Night / sleep aid",
+      "stress": "Stress relief",
+      "boredom": "Boredom"
+    },
+    "symptomsTitle": "Rate your current symptoms",
+    "symptomsSubtitle": "Past 7 days · scale 0–3",
+    "symptoms": {
+      "sleep": "Sleep problems",
+      "anxiety": "Anxiety / irritability",
+      "brainFog": "Brain fog",
+      "motivation": "Low motivation",
+      "cravings": "Cravings",
+      "mood": "Low mood / emotional flatness"
+    },
+    "calculatingTitle": "Analyzing your profile...",
+    "calculatingSteps": {
+      "usage": "Mapping usage patterns",
+      "symptoms": "Assessing symptom load",
+      "type": "Classifying reset type",
+      "protocol": "Building your protocol"
+    },
+    "baselineScore": "Baseline Score",
+    "resetProfile": "Reset Profile"
+  },
+  "paywall": {
+    "title": "Your protocol is ready.",
+    "subtitle": "Unlock the full reset system.",
+    "plans": {
+      "weekly": {
+        "label": "Weekly",
+        "period": "per week"
+      },
+      "monthly": {
+        "label": "Monthly",
+        "period": "per month"
+      },
+      "annual": {
+        "label": "Annual",
+        "period": "per year"
+      }
+    },
+    "recommended": "Annual recommended"
+  },
+  "dashboard": {
+    "tabs": {
+      "today": "Today",
+      "track": "Track",
+      "progress": "Progress",
+      "profile": "Profile"
+    },
+    "statusLabel": "Reset Status",
+    "active": "Active",
+    "phase": {
+      "hi": "Active Rebuild Phase",
+      "mid": "Stabilization Phase",
+      "lo": "High-Load Phase"
+    },
+    "cravingRiskLabel": "Craving Risk",
+    "sleepSignalLabel": "Sleep Signal",
+    "risk": {
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High"
+    },
+    "sleep": {
+      "stable": "Stable",
+      "recovering": "Recovering",
+      "disrupted": "Disrupted"
+    },
+    "interpretation": {
+      "steady": "System state looks steady today. Stay consistent with the protocol pillars.",
+      "stabilize": "Your baseline is rebuilding. Keep the routine compact and repeatable today.",
+      "rebuild": "This profile suggests a higher-load reset day. Reduce friction and prioritize recovery basics."
+    },
+    "dayStreak": "Day Streak",
+    "dailyProtocol": "Daily Protocol",
+    "subscores": {
+      "drive": "Drive",
+      "sleep": "Sleep",
+      "focus": "Focus",
+      "cravingControl": "Craving Control"
+    },
+    "logCheckIn": "Log Check-In",
+    "logCraving": "Log Craving",
+    "pillars": {
+      "morningAnchor": {
+        "title": "Morning Anchor",
+        "description": "Light, hydration, and breathwork"
+      },
+      "focusBlock": {
+        "title": "Focus Block",
+        "description": "90 minutes of protected deep work"
+      },
+      "move": {
+        "title": "Move",
+        "description": "Zone 2, walk, or mobility reset"
+      },
+      "eveningReset": {
+        "title": "Evening Reset",
+        "description": "Reduce stimulation and slow the system"
+      },
+      "sleepDiscipline": {
+        "title": "Sleep Discipline",
+        "description": "Consistent lights-out window"
+      }
+    }
+  },
+  "track": {
+    "title": "Daily Signal Check",
+    "signalTitle": "Daily Check-In",
+    "signalSaved": "Signal recorded",
+    "metrics": {
+      "mood": "Mood",
+      "energy": "Energy",
+      "focus": "Focus",
+      "anxiety": "Anxiety"
+    },
+    "submitSignal": "Submit Signal",
+    "cravingTitle": "Craving Log",
+    "quote": "Log the signal. Don't obey it.",
+    "intensity": "Intensity",
+    "trigger": "Trigger",
+    "recordSignal": "Record Signal",
+    "todaySignals": "Today's cravings",
+    "noSignals": "No cravings logged today.",
+    "crisis": {
+      "title": "Need immediate support?",
+      "body": "If your mood is very low and anxiety feels overwhelming right now, please reach out for immediate support.",
+      "link": "Find support now"
+    },
+    "triggers": {
+      "stress": "Stress",
+      "boredom": "Boredom",
+      "social": "Social",
+      "habit": "Habit",
+      "other": "Other"
+    }
+  },
+  "progress": {
+    "title": "Progress",
+    "current": "Current",
+    "baseline": "Baseline",
+    "delta": "Delta",
+    "currentStreak": "Current streak",
+    "bestStreak": "Best streak",
+    "recentSignals": "Recent signal log",
+    "trend": "7-day trend",
+    "days": "days",
+    "noSignals": "No recent signal entries yet."
+  },
+  "profile": {
+    "title": "Profile",
+    "primaryGoal": "Primary Goal",
+    "resetProfile": "Reset Profile",
+    "subscription": "Subscription",
+    "freePlan": "Free",
+    "upgrade": "Upgrade to Paywall",
+    "disclaimer": "Disclaimer",
+    "expandDisclaimer": "Show disclaimer",
+    "collapseDisclaimer": "Hide disclaimer",
+    "nonMedicalNote": "NeuroReset supports habit change, pattern awareness, and daily protocol tracking. It is not medical advice.",
+    "crisisSupport": "Crisis Support",
+    "crisisLink": "Find a Helpline"
+  },
+  "usertype": {
+    "wake_and_bake": {
+      "title": "Wake & Bake Loop",
+      "description": "High-dependency morning pattern. Reset priority: rebuild your early-day rhythm and protect your first focused hours."
+    },
+    "night_smoker": {
+      "title": "Night Smoker",
+      "description": "Sleep architecture looks under pressure. Reset priority: reduce late-day stimulation and support a steadier wind-down."
+    },
+    "dopamine_drainer": {
+      "title": "Dopamine Drainer",
+      "description": "Longer-term reward suppression pattern. Reset priority: restore baseline drive with simple, repeatable structure."
+    },
+    "high_functioning": {
+      "title": "High-Functioning",
+      "description": "Function stays online, but hidden performance costs still accumulate. Reset priority: protect clarity, sleep, and consistency."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.log
+*.tsbuildinfo
+node-v24.14.0-win-x64
+vite.config.js
+vite.config.d.ts

@@ -1,0 +1,250 @@
+{
+  "common": {
+    "appName": "NeuroReset",
+    "tagline": "Leistung. Klarheit. Kontrolle.",
+    "languageSelection": "Sprache auswählen",
+    "language": "Sprache",
+    "continue": "Weiter",
+    "back": "Zurück",
+    "next": "Weiter",
+    "cancel": "Abbrechen",
+    "viewProtocol": "Mein Protokoll ansehen",
+    "activateProtocol": "Protokoll aktivieren",
+    "limitedAccess": "Mit eingeschränktem Zugang fortfahren",
+    "enShort": "EN",
+    "deShort": "DE",
+    "scienceInformed": "Wissenschaftlich informiert",
+    "notMedicalAdviceShort": "Keine medizinische Beratung",
+    "soon": "Weitere Ziele folgen bald",
+    "day": "Tag",
+    "score": "Score",
+    "none": "Keine",
+    "mild": "Leicht",
+    "moderate": "Mäßig",
+    "severe": "Stark"
+  },
+  "onboarding": {
+    "notice": "Hinweis",
+    "disclaimerTitle": "Bevor du beginnst",
+    "disclaimerBody": "NeuroReset ist ein edukatives Habit-Tracking-Tool. Es diagnostiziert, behandelt oder heilt keine medizinischen Erkrankungen. Die Inhalte dienen ausschließlich zu Informationszwecken. Bei einem medizinischen Notfall oder einer psychischen Krise wende dich sofort an einen Arzt oder den Notruf.",
+    "agree": "Ich verstehe — Weiter",
+    "goalTitle": "Was ist dein Ziel?",
+    "goalSubtitle": "Dein Reset-Protokoll wird darauf aufgebaut.",
+    "goals": {
+      "quit_cannabis": "Cannabis vollständig aufhören",
+      "reduce_cannabis": "Cannabis-Konsum reduzieren",
+      "dopamine_reset": "Dopamin-Reset / Fokus aufbauen",
+      "quit_nicotine": "Nikotin aufhören",
+      "reduce_alcohol": "Alkohol reduzieren"
+    },
+    "frequencyTitle": "Wie oft konsumierst du?",
+    "frequencies": {
+      "multiple_daily": "Mehrmals täglich",
+      "once_daily": "Einmal täglich",
+      "most_days": "Die meisten Tage",
+      "few_weekly": "Einige Male pro Woche",
+      "already_stopped": "Ich habe bereits aufgehört"
+    },
+    "historyTitle": "Deine Konsumhistorie",
+    "durationLabel": "Konsumdauer",
+    "durations": {
+      "under_1yr": "Unter 1 Jahr",
+      "1_3yr": "1–3 Jahre",
+      "3_5yr": "3–5 Jahre",
+      "5plus_yr": "5+ Jahre"
+    },
+    "methodLabel": "Hauptmethode",
+    "methods": {
+      "flower": "Blüten",
+      "vape": "Vape",
+      "concentrate": "Konzentrat",
+      "edibles": "Edibles"
+    },
+    "timingTitle": "Wann konsumierst du typischerweise?",
+    "timingSubtitle": "Wähle alles Zutreffende aus",
+    "timings": {
+      "morning": "Morgens",
+      "afternoon_evening": "Nachmittags / abends",
+      "night": "Nachts / Einschlafhilfe",
+      "stress": "Stressabbau",
+      "boredom": "Langeweile"
+    },
+    "symptomsTitle": "Bewerte deine aktuellen Symptome",
+    "symptomsSubtitle": "Letzte 7 Tage · Skala 0–3",
+    "symptoms": {
+      "sleep": "Schlafprobleme",
+      "anxiety": "Angst / Reizbarkeit",
+      "brainFog": "Gehirnnebel",
+      "motivation": "Geringe Motivation",
+      "cravings": "Verlangen",
+      "mood": "Gedrückte Stimmung / emotionale Abflachung"
+    },
+    "calculatingTitle": "Profil wird analysiert...",
+    "calculatingSteps": {
+      "usage": "Konsummuster werden analysiert",
+      "symptoms": "Symptombelastung wird bewertet",
+      "type": "Reset-Typ wird klassifiziert",
+      "protocol": "Protokoll wird erstellt"
+    },
+    "baselineScore": "Basis-Score",
+    "resetProfile": "Reset-Profil"
+  },
+  "paywall": {
+    "title": "Dein Protokoll ist bereit.",
+    "subtitle": "Schalte das vollständige Reset-System frei.",
+    "plans": {
+      "weekly": {
+        "label": "Wöchentlich",
+        "period": "pro Woche"
+      },
+      "monthly": {
+        "label": "Monatlich",
+        "period": "pro Monat"
+      },
+      "annual": {
+        "label": "Jährlich",
+        "period": "pro Jahr"
+      }
+    },
+    "recommended": "Jährlich empfohlen"
+  },
+  "dashboard": {
+    "tabs": {
+      "today": "Heute",
+      "track": "Signal",
+      "progress": "Verlauf",
+      "profile": "Profil"
+    },
+    "statusLabel": "Reset-Status",
+    "active": "Aktiv",
+    "phase": {
+      "hi": "Aktive Rebuild-Phase",
+      "mid": "Stabilisierungsphase",
+      "lo": "Hochbelastungsphase"
+    },
+    "cravingRiskLabel": "Verlangen-Risiko",
+    "sleepSignalLabel": "Schlafsignal",
+    "risk": {
+      "low": "Niedrig",
+      "moderate": "Moderat",
+      "high": "Hoch"
+    },
+    "sleep": {
+      "stable": "Stabil",
+      "recovering": "Erholt sich",
+      "disrupted": "Gestört"
+    },
+    "interpretation": {
+      "steady": "Der Systemstatus wirkt heute stabil. Halte die Protokoll-Pfeiler konstant.",
+      "stabilize": "Deine Basis baut sich wieder auf. Halte die Routine heute kompakt und wiederholbar.",
+      "rebuild": "Dieses Profil spricht für einen belastenderen Reset-Tag. Reduziere Reibung und priorisiere die Basics."
+    },
+    "dayStreak": "Tage Streak",
+    "dailyProtocol": "Tagesprotokoll",
+    "subscores": {
+      "drive": "Antrieb",
+      "sleep": "Schlaf",
+      "focus": "Fokus",
+      "cravingControl": "Craving-Kontrolle"
+    },
+    "logCheckIn": "Check-In erfassen",
+    "logCraving": "Verlangen erfassen",
+    "pillars": {
+      "morningAnchor": {
+        "title": "Morgen-Anker",
+        "description": "Licht, Wasser und Atemfokus"
+      },
+      "focusBlock": {
+        "title": "Fokus-Block",
+        "description": "90 Minuten geschützte Deep-Work-Zeit"
+      },
+      "move": {
+        "title": "Bewegen",
+        "description": "Zone 2, Spaziergang oder Mobility-Reset"
+      },
+      "eveningReset": {
+        "title": "Abend-Reset",
+        "description": "Stimulation senken und runterfahren"
+      },
+      "sleepDiscipline": {
+        "title": "Schlaf-Disziplin",
+        "description": "Konstantes Lights-out-Fenster"
+      }
+    }
+  },
+  "track": {
+    "title": "Täglicher System-Check",
+    "signalTitle": "Täglicher Check-In",
+    "signalSaved": "Signal gespeichert",
+    "metrics": {
+      "mood": "Stimmung",
+      "energy": "Energie",
+      "focus": "Fokus",
+      "anxiety": "Angst"
+    },
+    "submitSignal": "Signal speichern",
+    "cravingTitle": "Verlangen protokollieren",
+    "quote": "Signal erfassen. Nicht gehorchen.",
+    "intensity": "Intensität",
+    "trigger": "Auslöser",
+    "recordSignal": "Signal erfassen",
+    "todaySignals": "Heutige Cravings",
+    "noSignals": "Heute wurden noch keine Cravings erfasst.",
+    "crisis": {
+      "title": "Brauchst du sofort Unterstützung?",
+      "body": "Wenn deine Stimmung gerade sehr niedrig ist und Angst überwältigend wirkt, hole dir bitte sofort Unterstützung.",
+      "link": "Jetzt Hilfe finden"
+    },
+    "triggers": {
+      "stress": "Stress",
+      "boredom": "Langeweile",
+      "social": "Sozial",
+      "habit": "Gewohnheit",
+      "other": "Sonstiges"
+    }
+  },
+  "progress": {
+    "title": "Verlauf",
+    "current": "Aktuell",
+    "baseline": "Basis",
+    "delta": "Delta",
+    "currentStreak": "Aktuelle Streak",
+    "bestStreak": "Beste Streak",
+    "recentSignals": "Letzte Signale",
+    "trend": "7-Tage-Verlauf",
+    "days": "Tage",
+    "noSignals": "Noch keine aktuellen Signal-Einträge."
+  },
+  "profile": {
+    "title": "Profil",
+    "primaryGoal": "Hauptziel",
+    "resetProfile": "Reset-Profil",
+    "subscription": "Abonnement",
+    "freePlan": "Kostenlos",
+    "upgrade": "Zur Paywall",
+    "disclaimer": "Haftungsausschluss",
+    "expandDisclaimer": "Disclaimer anzeigen",
+    "collapseDisclaimer": "Disclaimer ausblenden",
+    "nonMedicalNote": "NeuroReset unterstützt Verhaltensänderung, Mustererkennung und tägliches Protokoll-Tracking. Es ist keine medizinische Beratung.",
+    "crisisSupport": "Krisenhilfe",
+    "crisisLink": "Find a Helpline"
+  },
+  "usertype": {
+    "wake_and_bake": {
+      "title": "Wake & Bake Loop",
+      "description": "Hochabhängiges Morgenmuster. Reset-Priorität: den Tagesstart neu ordnen und die ersten Fokusstunden schützen."
+    },
+    "night_smoker": {
+      "title": "Night Smoker",
+      "description": "Die Schlafarchitektur wirkt belastet. Reset-Priorität: späte Stimulation senken und den Abend stabilisieren."
+    },
+    "dopamine_drainer": {
+      "title": "Dopamine Drainer",
+      "description": "Muster mit längerfristiger Belohnungsdämpfung. Reset-Priorität: Grundantrieb mit einfacher Struktur zurückholen."
+    },
+    "high_functioning": {
+      "title": "High-Functioning",
+      "description": "Funktion bleibt erhalten, aber versteckte Leistungskosten summieren sich. Reset-Priorität: Klarheit, Schlaf und Konstanz schützen."
+    }
+  }
+}
